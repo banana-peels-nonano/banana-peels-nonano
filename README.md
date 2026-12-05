@@ -4,8 +4,7 @@
 </picture>
 
 <p align="center">
-  <b>Sakshaam Kaushal</b><br>
-  I build software that shows its working: robot-simulation tooling, AI systems that cite their evidence, and small strange desktop things.
+  <b>Sakshaam Kaushal</b>
 </p>
 
 <p align="center">
@@ -147,6 +146,8 @@ A three-layer parallax starfield, particle explosions, three-button controls, an
 </td></tr>
 </table>
 
+<img src="assets/profile/divider.png" width="100%" alt="">
+
 ## `$ ls ~/experiments`
 
 **[Charter House](https://github.com/banana-peels-nonano/atrium)** · a governed, model-agnostic system for pressure-testing a startup idea before anyone builds it. A hash-chained, append-only ledger; personal data that provably never leaves for a cloud model; single-use approval tokens for anything irreversible; 787 tests behind ten CI merge gates. Finished to its v1 boundary, then pointed at its own premise and archived on purpose. The retrospective in its README is the most useful part.
@@ -167,18 +168,37 @@ A three-layer parallax starfield, particle explosions, three-button controls, an
 
 ## `$ git log --oneline`
 
+<!-- gitlog:start -->
 ```text
-97c3e15  2026-12-03  classic2gz 0.1.0 released to PyPI
-b020e92  2026-11-14  PERPLEXED 2.0 backend begins
-68c936a  2026-09-29  Mirror: final demo build for the CDPG Stage II finals
-7db126a  2026-08-02  Charter House: core loop closed, then archived on purpose
-aea0030  2026-06-23  Apricot moves onto the Windows taskbar
-56f2527  2026-06-12  the_charter_house: first prototype of the idea
-5c00112  2026-05-29  Galaga boots on an Arduino Nano
+39117a9  2026-12-04  classic2gz         test: compare odometry consistency, not totals that dep…
+b89413e  2026-11-22  perplexed          Records tab: option to show every company's records to…
+68c936a  2026-09-29  mirror             final demo build and operator runbook
+7db126a  2026-08-02  charter-house      feat(core-loop): the founder's words reach the model +…
+f6189b1  2026-06-24  apricot            refactor: drop dead procedural RenderConfig, fix stale…
+607a0f5  2026-06-13  the_charter_house  Seed LESSONS.md with 30 lessons extracted from the idea…
+5c00112  2026-05-29  galaga             Initial Galaga project
 ```
+<!-- gitlog:end -->
+
+<img src="assets/profile/divider.png" width="100%" alt="">
 
 ## `$ ping sakshaam`
 
 [LinkedIn](https://www.linkedin.com/in/sakshaam-kaushal) &nbsp;·&nbsp; [GitHub](https://github.com/banana-peels-nonano)
+
+<details>
+<summary><code>$ cat .plan</code></summary>
+
+```text
+Login: sakshaam                          Name: Sakshaam Kaushal
+Plan:
+  - teach classic2gz ros2_control, then world files
+  - keep the squirrel fed
+  - [redacted]
+  - [redacted]
+No unread mail.
+```
+
+</details>
 
 <p align="center"><sub>signal stable · last updated December 2026</sub></p>
