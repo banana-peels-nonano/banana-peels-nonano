@@ -157,10 +157,10 @@ A three-layer parallax starfield, particle explosions, three-button controls, an
 {
   "languages": ["Python", "C#", "C++", "TypeScript", "JavaScript", "SQL"],
   "backend":   ["FastAPI", "Flask", "SQLAlchemy", "Alembic", "PostgreSQL", "WebSockets"],
-  "robotics":  ["ROS 2", "Gazebo Classic", "Gazebo Harmonic", "ros_gz_bridge"],
+  "robotics":  ["ROS 2", "Gazebo Classic", "Gazebo Harmonic"],
   "ai":        ["Claude API", "Groq", "Ollama", "LanceDB"],
   "desktop":   [".NET 8", "WPF"],
-  "embedded":  ["Arduino", "PlatformIO", "ATmega328"],
+  "embedded":  ["Arduino", "PlatformIO"],
   "tooling":   ["pytest", "Ruff", "uv", "Docker", "GitHub Actions"]
 }
 ```
