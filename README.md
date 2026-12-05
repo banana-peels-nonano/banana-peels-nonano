@@ -37,11 +37,10 @@ recently   PERPLEXED 2.0 backend, built against a hard deadline
 <a href="#win-galaga"><img src="assets/profile/folders/galaga.png" width="158" alt="galaga folder"></a>
 </td></tr></table>
 
-<a name="win-perplexed"></a>
 <table>
 <tr><td>
 <details>
-<summary><img src="assets/profile/windows/perplexed.png" width="93%" alt="perplexed.exe: click to open"></summary>
+<summary><a name="win-perplexed"><img src="assets/profile/windows/perplexed.png" width="93%" alt="perplexed.exe: click to open"></a></summary>
 
 ### PERPLEXED 2.0
 
@@ -61,11 +60,10 @@ Teams can't open the company's records. Everything they learn comes from intervi
 </td></tr>
 </table>
 
-<a name="win-mirror"></a>
 <table>
 <tr><td>
 <details>
-<summary><img src="assets/profile/windows/mirror.png" width="93%" alt="mirror.exe: click to open"></summary>
+<summary><a name="win-mirror"><img src="assets/profile/windows/mirror.png" width="93%" alt="mirror.exe: click to open"></a></summary>
 
 ### Mirror
 
@@ -85,11 +83,10 @@ A household's costly moments often leave a single trace in its bank data: a char
 </td></tr>
 </table>
 
-<a name="win-classic2gz"></a>
 <table>
 <tr><td>
 <details>
-<summary><img src="assets/profile/windows/classic2gz.png" width="93%" alt="classic2gz: click to open"></summary>
+<summary><a name="win-classic2gz"><img src="assets/profile/windows/classic2gz.png" width="93%" alt="classic2gz: click to open"></a></summary>
 
 ### classic2gz
 
@@ -109,11 +106,10 @@ Moving a robot off Gazebo Classic means rewriting its simulator plugins by hand 
 </td></tr>
 </table>
 
-<a name="win-apricot"></a>
 <table>
 <tr><td>
 <details>
-<summary><img src="assets/profile/windows/apricot.png" width="93%" alt="apricot.exe: click to open"></summary>
+<summary><a name="win-apricot"><img src="assets/profile/windows/apricot.png" width="93%" alt="apricot.exe: click to open"></a></summary>
 
 ### Apricot
 
@@ -132,11 +128,10 @@ A hidden window's taskbar button *is* the squirrel. It animates there frame by f
 </td></tr>
 </table>
 
-<a name="win-galaga"></a>
 <table>
 <tr><td>
 <details>
-<summary><img src="assets/profile/windows/galaga.png" width="93%" alt="galaga.hex: click to open"></summary>
+<summary><a name="win-galaga"><img src="assets/profile/windows/galaga.png" width="93%" alt="galaga.hex: click to open"></a></summary>
 
 ### Galaga
 
